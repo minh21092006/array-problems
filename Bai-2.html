@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+        var n = parseInt(prompt("Enter number of elements:"));
+        var arr = new Array(n);
+        var result = "";
+        for (var i = 0; i < n; i++) {
+            arr[i] = prompt("Enter a number " + (i + 1) + ":");
+            if(i==0) result+=arr[i];
+            else{
+                if(parseInt(arr[i-1])%2==0 && parseInt(arr[i])%2==0){
+                    result+="-"+arr[i];
+                }
+                else{
+                    result+=arr[i];
+                }
+            }
+        }
+        alert("Resulting string: " + result);
+    </script>
+
+</body>
+</html>

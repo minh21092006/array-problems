@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+        var str=prompt("Enter a string:");
+        var upper="ABCDEFGHIJKLMNOPQRSTUVWXYZ";
+        var lower="abcdefghijklmnopqrstuvwxyz";
+        var result = "";
+        for(var i=0;i<str.length;i++){
+            if(upper.indexOf(str[i]) != -1){
+                result += lower[upper.indexOf(str[i])];
+            } else if(lower.indexOf(str[i]) != -1){
+                result += upper[lower.indexOf(str[i])];
+            } else {
+                result += str[i];
+            }
+        }
+        console.log(result);
+    </script>
+</body>
+</html>
